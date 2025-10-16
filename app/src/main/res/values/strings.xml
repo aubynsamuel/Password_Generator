@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Password_Generator</string>
+    <string name="enter_preferred_length">Enter Preferred Length</string>
+    <string name="copy_to_clipboard">Copy To Clipboard</string>
+    <string name="password_generator">Password Generator</string>
+    <string name="password">Password</string>
+    <string name="generate">Generate</string>
+</resources>
