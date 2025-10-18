@@ -1,6 +1,6 @@
 # Password Generator
 
-A simple Android application to generate strong passwords.
+A simple Android application to generate strong passwords. Built using the traditional Android Views framework.
 
 ## Features
 
